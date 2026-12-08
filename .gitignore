@@ -2,3 +2,6 @@
 .user.yml
 /logs
 logs
+
+/venv_dbt
+.vscode
